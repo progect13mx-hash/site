@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Солнечные решения</title>
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/catalog.js" defer></script>
+    <script src="js/burger_menu.js" defer></script>
+    
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" alt="Логотип">
+            </a>
+
+            <!-- BURGER -->
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- NAV -->
+            <nav class="headrer__nav" id="nav">
+                <a href="#about" class="header_link">О нас</a>
+                <a href="#catalog" class="header_link">Каталог</a>
+                <a href="#contacts" class="header_link">Контакты</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="welcome">
+            <div class="container">
+                <div class="welcome__desc">
+                    <h1 class="welcome__title">Добро пожаловать!</h1>
+                    <p class="welcome__text">
+                    Проект А90В.com — лидер в РФ в разработке и производстве качественных изделий из алюминия 
+                    закаленного стекла и прочих пластиков в Санкт-Петербурге и Ленинградской области.
+                    У нас вы найдете лучшие решения для обустройства загородной жизни. 
+                    </p>
+                </div>
+                    <img src="img/main.jpg" alt="" class="welcome__img">
+            </div>
+        </section>
+
+        <section class="section_about_company" id="about">
+            <div class="container">
+                <div class="about_company">
+                    <img src="img/company/company.jpg" alt="" class="img_company">
+                    <div>
+                        <h2 class="main_text_company">
+                            О компании
+                        </h2>
+                        <p class="text_company">
+                            Проект «Солнечные решения» — это изделия из алюминия
+                            и высококачественных пластиков для загородной жизни.
+                            Это теплицы перголы, шатры и многое другое,
+                            в производстве которых применяются самые надежные материалы,
+                            акцент сделан на долговечности и в высоком качестве
+                            своих изделий.
+
+                            Нет ржавения присущему железу,
+                            нет разбухания присущему дереву и ДСП.
+                        </p>
+                            <div class="icons">
+                                <div class="icons_1">
+                                    <img src="img/company/icons_1.svg" alt="#">
+                                    <p>Прочный алюминиевый профиль</p>
+                                </div>
+                                <div class="icons_2">
+                                    <img src="img/company/icons_2.svg" alt="#">
+                                    <p>Устойчивость к коррозии и влаге</p>
+                                </div>
+                                <div class="icons_3">
+                                    <img src="img/company/icons_3.svg" alt="#">
+                                    <p>Экологичность и современный дизайн</p>
+                                </div>
+                                <div class="icons_4">
+                                     <img src="img/company/icons_4.svg" alt="#">
+                                     <p>Простой и быстрый монтаж</p>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="features">
+            <div class="container">
+                <img src="img/features/features.png" alt="#" class="features_main">
+                <img src="img/features/991d399c-c63a-4aa6-9ee4-26517b17b6b1 1.png" alt="#" class="features_main_1">
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="container">
+                <h2 class="catalog__title">Смотреть каталог</h2>
+                <p class="catalog__subtitle">Ознакомьтесь с нашим каталогом систем устройства загородных систем с подробными характеристиками.</p>
+                <div class="catalog__inner">
+                
+                    <!-- Категории -->
+                    <ul class="catalog__categories" role="tablist" aria-label="Категории каталога">
+                        <li class="catalog__category active" role="tab" tabindex="0" aria-selected="true"  data-category="teplicy">Теплицы</li>
+                        <li class="catalog__category"        role="tab" tabindex="0" aria-selected="false" data-category="parniki">Парники</li>
+                        <li class="catalog__category"        role="tab" tabindex="0" aria-selected="false" data-category="pergoly">Перголы</li>
+                        <li class="catalog__category"        role="tab" tabindex="0" aria-selected="false" data-category="postrojki">Постройки</li>
+                        <li class="catalog__category"        role="tab" tabindex="0" aria-selected="false" data-category="aksessuary">Аксессуары</li>
+                        <li class="catalog__category"        role="tab" tabindex="0" aria-selected="false" data-category="drugoe">Другое</li>
+                    </ul>
+                
+                    <!-- Карточки -->
+                    <div class="catalog__cards" role="tabpanel">
+                    
+                        <!-- Теплицы -->
+                        <div class="catalog__group active" data-group="teplicy">
+                        
+                           
+                            <article class="catalog__card">
+                                <img src="img/greenhouses_1/img169.jpg" alt="Теплица Стандарт" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Теплица «Стандарт»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Широкий размерный ряд</li>
+                                        <li>Алюминиевый профиль 150×60 мм</li>
+                                        <li>Распашная одинарная или двойная дверь и форточка</li>
+                                        <li>Встроенный водосток</li>
+                                        <li>Капельный автополив</li>
+                                        <li>Возможность дооснащения теплицы фитолампами</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о теплице Стандарт">Узнать больше</a>
+                                </div>
+                            </article>
+                        
+                            
+                            <article class="catalog__card">
+                                <img src="img/greenhouses_1/img190.jpg" alt="Теплица Премиум" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Теплица «Премиум»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Раздвижные двери и две форточки</li>
+                                        <li>Цоколь со встроенной сиситемой коммуникаций внутри</li>
+                                        <li>Электрические шторы (экраны) для защиты растений от перегрева</li>
+                                        <li>Капельный автополив и датчики влажности почвы</li>
+                                        <li>Автооткрытие форточек и лючков</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о теплице Премиум">Узнать больше</a>
+                                </div>
+                            </article>
+                        
+                            <article class="catalog__card">
+                                <img src="img/greenhouses_1/img174.jpg" alt="Теплица Макси" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Теплица «Макси»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Широкий размерный ряд</li>
+                                        <li>Алюминиевый профиль 150×60 мм</li>
+                                        <li>Распашная одинарная или двойная дверь и форточка</li>
+                                        <li>Встроенный водосток</li>
+                                        <li>Капельный автополив</li>
+                                        <li>Возможность дооснащения теплицы фитолампами</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о теплице Макси">Узнать больше</a>
+                                </div>
+                            </article>
+                        
+                        </div>
+                    
+                        <!-- Парники -->
+                        <div class="catalog__group" data-group="parniki">
+                            <article class="catalog__card">
+                                <img src="img/greenhouses/img213.jpg" alt="Парник Мини" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Парник «Мини»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Компактный размер</li>
+                                        <li>Лёгкий алюминиевый каркас</li>
+                                        <li>Поликарбонатное покрытие</li>
+                                        <li>Простой монтаж</li>
+                                        <li>Устойчивость к ветру</li>
+                                        <li>Долговечность</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о парнике Мини">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/greenhouses/img206.jpg" alt="Парник Стандарт" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Парник «Стандарт»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Компактный размер</li>
+                                        <li>Лёгкий алюминиевый каркас</li>
+                                        <li>Поликарбонатное покрытие</li>
+                                        <li>Простой монтаж</li>
+                                        <li>Устойчивость к ветру</li>
+                                        <li>Долговечность</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о парнике Стандарт">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/greenhouses/img211.jpg" alt="Парник Макси" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Парник «Макси»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Компактный размер</li>
+                                        <li>Лёгкий алюминиевый каркас</li>
+                                        <li>Поликарбонатное покрытие</li>
+                                        <li>Простой монтаж</li>
+                                        <li>Устойчивость к ветру</li>
+                                        <li>Долговечность</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о парнике Макси">Узнать больше</a>
+                                </div>
+                            </article>
+                        </div>
+                    
+                        <!-- Перголы -->
+                        <div class="catalog__group" data-group="pergoly">
+                            <article class="catalog__card">
+                                <img src="img/catalog/pergola_1.jpg" alt="Пергола Классик" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Пергола «Классик»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Алюминиевый профиль</li>
+                                        <li>Поворотные ламели</li>
+                                        <li>Встроенный водосток</li>
+                                        <li>Светодиодная подсветка</li>
+                                        <li>Боковые шторы в комплекте</li>
+                                        <li>Антикоррозийное покрытие</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о перголе Классик">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                
+                                <img src="img/catalog/pergola_2.jpg" alt="Пергола Премиум" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Пергола «Премиум»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Алюминиевый профиль</li>
+                                        <li>Поворотные ламели</li>
+                                        <li>Встроенный водосток</li>
+                                        <li>Светодиодная подсветка</li>
+                                        <li>Боковые шторы в комплекте</li>
+                                        <li>Антикоррозийное покрытие</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о перголе Премиум">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/pergola_3.jpg" alt="Пергола Макси" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Пергола «Макси»</h3>
+                                    <ul class="catalog__card-list">
+                                        <li>Алюминиевый профиль</li>
+                                        <li>Поворотные ламели</li>
+                                        <li>Встроенный водосток</li>
+                                        <li>Светодиодная подсветка</li>
+                                        <li>Боковые шторы в комплекте</li>
+                                        <li>Антикоррозийное покрытие</li>
+                                    </ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о перголе Макси">Узнать больше</a>
+                                </div>
+                            </article>
+                        </div>
+                    
+                        <!-- Постройки -->
+                        <div class="catalog__group" data-group="postrojki">
+                            <article class="catalog__card">
+                                <img src="img/catalog/postrojka_1.jpg" alt="Постройка Стандарт" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Постройка «Стандарт»</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о постройке Стандарт">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/postrojka_2.jpg" alt="Постройка Премиум" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Постройка «Премиум»</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о постройке Премиум">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/postrojka_3.jpg" alt="Постройка Макси" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Постройка «Макси»</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о постройке Макси">Узнать больше</a>
+                                </div>
+                            </article>
+                        </div>
+                    
+                        <!-- Аксессуары -->
+                        <div class="catalog__group" data-group="aksessuary">
+                            <article class="catalog__card">
+                                <img src="img/catalog/aksessuar_1.jpg" alt="Аксессуар 1" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Аксессуар 1</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше об аксессуаре 1">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/aksessuar_2.jpg" alt="Аксессуар 2" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Аксессуар 2</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше об аксессуаре 2">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/aksessuar_3.jpg" alt="Аксессуар 3" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Аксессуар 3</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше об аксессуаре 3">Узнать больше</a>
+                                </div>
+                            </article>
+                        </div>
+                    
+                        <!-- Другое -->
+                        <div class="catalog__group" data-group="drugoe">
+                            <article class="catalog__card">
+                                <img src="img/catalog/drugoe_1.jpg" alt="Товар 1" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Товар 1</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о товаре 1">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/drugoe_2.jpg" alt="Товар 2" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Товар 2</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о товаре 2">Узнать больше</a>
+                                </div>
+                            </article>
+                            <article class="catalog__card">
+                                <img src="img/catalog/drugoe_3.jpg" alt="Товар 3" class="catalog__card-img">
+                                <div class="catalog__card-body">
+                                    <h3 class="catalog__card-title">Товар 3</h3>
+                                    <ul class="catalog__card-list"><li>Характеристика 1</li><li>Характеристика 2</li><li>Характеристика 3</li></ul>
+                                    <a href="#" class="catalog__card-btn" aria-label="Узнать больше о товаре 3">Узнать больше</a>
+                                </div>
+                            </article>
+                        </div>
+                    
+                    </div><!-- /.catalog__cards -->
+                </div><!-- /.catalog__inner -->
+            </div><!-- /.container -->
+        </section>
+
+        <section class="about__us">
+            <div class="container">
+                <div class="about__us__text">
+                    <img src="img/main_logo.svg" alt="A90B.com" class="main_logo">
+                    <h3>О нас</h3>
+                    <p><strong>Компания А90В.com</strong>
+                        Официальный дистрибьютер продукции HCS в России
+                    </p>
+                    <p>
+                        Инновационный лидер России по инжинирингу, дизайну и производству 
+                        лабораторной мебели и систем безопасности на основе алюмо-композитов. 
+                        Наше производство находится в Санкт-Петербурге. 
+                        Мы предоставляем 6-летнюю гарантию и 25-летний жизненный цикл за счёт 
+                        использования новых материалов с заданными свойствами и цветом. 
+                        Конструкционное исполнение подстраиваем под задачу и в видение заказчиков.
+                    </p>
+                </div>
+                <div class="about_us_images">
+                    <img src="img/about_us/about_img_1.png" alt="Лаборатория 1">
+                    <img src="img/about_us/about_img_2.png" alt="Лаборатория 2">
+                    <img src="img/about_us/about_img_3.png" alt="Лаборатория 3">
+                </div>
+            </div>
+        </section>
+
+        <section class="why-us">
+            <div class="container">
+                <div class="why-us__text">
+                    <h3>Выбирайте нас!</h3>
+                    <p>Предлагаем профессионализм, местную поддержку и гарантию. Как официальный дилер, обеспечиваем качественные решения</p>
+                </div>
+                <div class="why-us__cards">
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon">✓</div>
+                        <div class="why-us__card-content">
+                            <h4>Профессионализм</h4>
+                            <p>Мы работаем с высококачественными системами, разработанными на основе научно-технических инноваций.</p>
+                        </div>
+                    </div>
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon">✓</div>
+                        <div class="why-us__card-content">
+                            <h4>Надёжность</h4>
+                            <p>Наши решения обеспечивают безопасность и стабильность работы в различных учреждениях.</p>
+                        </div>
+                    </div>
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon">✓</div>
+                        <div class="why-us__card-content">
+                            <h4>Локальная поддержка</h4>
+                            <p>Мы предоставляем профессиональную поддержку и обслуживание на территории России.</p>
+                        </div>
+                    </div>
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon">✓</div>
+                        <div class="why-us__card-content">
+                            <h4>Гарантия</h4>
+                            <p>Мы обеспечиваем гарантию качества на все предлагаемые решения.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contacts">
+            <div class="container">
+                <h2 class="contact__title">Свяжитесь с нами</h2>
+                <p class="contact__subtitle">
+                    Мы работаем каждый день, включая все будние дни, с 9:00 утра до 18:00 вечера,
+                    обеспечивая нашим клиентам постоянное обслуживание.
+                </p>
+                
+                    <div class="contact__inner">
+                    
+                        <!-- Левая часть -->
+                        <div class="contact__info">
+                        
+                            <div class="contact__phone">
+                               <a href="tel:+79112907711">+7 (911) 290-77-11</a>
+                            </div>
+                        
+                            <div class="contact__cities">
+                                <p>Санкт-Петербург</p>
+                                <p>Москва</p>
+                            </div>
+                        
+                            <div class="contact__icons">
+                                <a href="https://a90b.com/" target="_blank" class="contact__icon" aria-label="Сайт">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <line x1="2" y1="12" x2="22" y2="12"/>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                    </svg>
+                                </a>
+                                <a href="mailto:test@mail.com" class="contact__icon" aria-label="Email">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </a>
+                                <a href="tel:+79112907711" class="contact__icon" aria-label="Телефон">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    
+                        <!-- Правая часть (форма) -->
+                        <form class="contact__form">
+                        
+                            <input type="email" placeholder="Адрес электронной почты">
+                            <input type="text" placeholder="Ваше имя">
+                            <textarea placeholder="Ваши комментарии"></textarea>
+                        
+                            <button type="submit">Связаться с нами</button>
+                        
+                        </form>
+                    
+                    </div>
+                
+            </div>
+        </section>
+    </main>
+</body>
+</html>
